@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rana Alhurtumi 👋
+**Software Engineer | Full Stack Developer** · Jeddah, Saudi Arabia
 
-<!--
-**ranaahmd/ranaahmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (Umm Al-Qura University) who builds web applications
+end to end, with a focus on debugging, integrations and Arabic/RTL interfaces.
 
-Here are some ideas to get you started:
+## Featured projects
+- [SmartMargin](https://github.com/ranaahmd/smartmargin-frontend): product costing and pricing app (React, Django REST, PostgreSQL, Docker)
+- [Portfolio](https://github.com/ranaahmd/Rana): Django REST API with a bilingual Arabic/English front end ([live](https://rana-alhurtumi.netlify.app))
+- [SEO Checker Pro](https://github.com/ranaahmd/SEO): technical SEO audits with PDF reports (FastAPI, React)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend:** Django REST Framework, Node.js, .NET (project use), JWT
+- **Data & tools:** PostgreSQL, MySQL, SQLite, Docker, GitHub Actions
+- **Mobile:** Flutter, Dart
